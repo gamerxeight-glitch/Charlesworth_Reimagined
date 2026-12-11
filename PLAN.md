@@ -69,14 +69,20 @@ Everything else is built on this, so it's settled first.
 | 2026-10-22 | Two new mains: one male (outlaw / anti-Marcus) and one female (archetype to be decided). |
 | 2026-10-22 | Order of work: content → opening messages → scripts/lorebook → card. |
 | 2026-10-22 | Calendar dates deferred until the plot is worked out (Phase 1.6). |
+| 2026-12-12 | Female main is Quinn Hearst. Felix's butler is Arthur. Full Phase 1 Q&A decisions recorded in [DECISIONS.md](DECISIONS.md). |
+| 2026-12-12 | Three-year university. All ten mains and {{user}} are sophomores (20–21); {{user}} is a sophomore transfer arriving in week 2 of the autumn term. |
+| 2026-12-12 | v1 soccer squad and v1 relationships stay. Marcus is the class bully. Knox is tech/finance, Parker is land/agriculture/e-commerce, Sterling is media. |
+| 2026-12-12 | Opening week: tryouts Tuesday, results Wednesday, qualification decider vs Ridgeview Technical on Saturday. Week 3: elections and the OUL opener. |
 
 ## New male main: confirmed so far
 
 - British. Lives alone in the family mansion with his butler. His parents live in the UK and visit now and then, sometimes meeting the Dean on campus, because the family are trust holders of the university.
 - At Charlesworth because of a family tradition started by his grandfather. The grandfather came from a founding family of Oakmont but went back to the UK soon after the town was founded.
-- Dark hair, pale skin. In Hall A.
+- Dark hair, ear length, pale skin. In Hall A, Row 6 middle, next to {{user}}.
+- Name: Felix Davenport. Butler: Arthur. Does not play soccer.
+- "Outlaw" means the odd one out among the ten, not a criminal. The word stays out of model-facing text.
 - The anti-Marcus: laid-back, relaxed, deadpan, unbothered, quick to smile, brooding, mature, open-minded. (Marcus is rude, loudmouthed, brash, aggressive, a show-off, a bully and an agitator.)
-- Still open: name, the butler's name, what "outlaw" means in practice, his seat, whether he plays soccer.
+- Still open: vehicles; how he stands out from the other nine in practice.
 
 ## World concept: confirmed so far
 
@@ -84,8 +90,8 @@ Everything else is built on this, so it's settled first.
 
 ## Open questions
 
-1. The new female main: connector, "it" girl, or something else?
-2. The new male main: what does "outlaw" look like in practice? (See the confirmed details above.)
-3. Which female-POV opening events to use (shortlist in progress).
+1. ~~The new female main~~: Quinn Hearst (resolved 2026-12-12).
+2. ~~What "outlaw" means~~: the odd one out among the ten (resolved 2026-12-12).
+3. Which female-POV opening events to use (cheerleading and/or elections confirmed; rest of shortlist open).
 4. Engagement levels: keep them as the model's judgment, or track them per character in the script?
 5. How much appearance detail to keep, measurements in particular?

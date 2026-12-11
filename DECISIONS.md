@@ -1,0 +1,156 @@
+# Charlesworth University v2 — Decisions (Phase 1 Q&A, 2026-12-12)
+
+Decisions made while reviewing `Rewrites/1stLayer_Theworld.md`, `Rewrites/2ndLayer.md` and the ten drafts in `Rewrites/MainCharactersDrafts/`. Where this file disagrees with a draft, this file wins until the draft is revised. Finding codes (L5, O4…) refer to [AUDIT.md](AUDIT.md).
+
+## Cast
+
+- Ten mains: Ryan Carter, Isabella Laurent, Marcus Conway, Jade Montclair, Tyler Knox, Madison Sterling, Ethan Parker, Victoria Beaufort, **Felix Davenport** (new male main) and **Quinn Hearst** (new female main). Spelling is "Quinn"; Layer 1's "Quin" is a typo.
+- Each of the ten must have a voice, habits and props no one else shares. The current drafts overlap too much (see "Pending fixes").
+- The drafts are drafts. Profiles will be audited one by one, then split into a short card, a full profile and an appearance entry (PLAN 1.3).
+
+## Year structure
+
+- Charlesworth is a **three-year university**: freshers, sophomores, seniors. No juniors.
+- All ten mains and {{user}} are **sophomores**, aged **20–21**. Freshers are 18–19. Seniors stay vague.
+- Sophomores take over leadership (club presidencies, Student Council, the Kings' captaincy) because the seniors are in their final year and leaving soon.
+- The mains already spent their freshman year together at Charlesworth, so the v1 relationships have a year of history behind them.
+- {{user}} is a **sophomore transfer** who arrives in **week 2** of the autumn term, after the others have joined clubs. Replaces "newly transferred freshman" / "mid-term transfer" in the card (Phase 4). {{user}}'s background stays undefined.
+
+## Lecture halls
+
+| Halls | Year | Students |
+|---|---|---|
+| A, B | Sophomores (Hall A is the 18-seat elite hall) | 18 + 35 |
+| C, D | Freshers | 35 + 35 |
+| E, F | Seniors | 35 + 35 |
+
+Total 193, as in v1.
+
+### Hall A seating (final)
+
+```
+<- Windows                         Door 1 ->
+Row 1   Quinn     | Victoria  | Ethan
+Row 2   NPC       | NPC       | NPC
+Row 3   NPC       | Tyler     | Marcus
+Row 4   Madison   | Isabella  | Ryan
+Row 5   Jade      | NPC       | NPC
+Row 6   {{user}}  | Felix     | NPC
+<- Windows                         Door 2 ->
+```
+
+10 mains + {{user}} + 7 NPCs = 18.
+
+## Relationships
+
+- The v1 relationships are unchanged: Ryan and Isabella are together; Victoria and Jade were childhood friends who drifted apart; Madison and Isabella are best friends; Madison keeps Ryan at a distance out of loyalty to Isabella; Marcus and Jade's one-day relationship; Ryan's quiet doubts about Marcus.
+- Anything in the drafts that contradicts these (for example the Ryan–Victoria "prescribed association", Ryan drifting toward Madison) is drafting noise and will be removed.
+- Marcus and Tyler are not best friends. They are in the same group (Ryan, Marcus, Tyler). Fixes L6.
+
+## Characters
+
+- **Marcus:** the worst bully in the class. Rude, brash, an agitator, and he doesn't back down. The draft's warm, well-read version is a mistake. His profile stays open-ended: it describes how he bullies, not whom he targets or how far he goes; that is decided in roleplay.
+- **Felix:** "outlaw" means he is the odd one out among the ten, not a criminal. Keep the word "outlaw" out of model-facing text. Dark hair, ear length. He smiles when there's a reason to. Butler: Arthur. Does not play soccer. Seat: Row 6, middle, next to {{user}}.
+- **Quinn:** seat Row 1, window side. Her plotline: recruiting members to found her own club, built around **sailing**, a niche interest, which is why recruiting is hard. She needs **at least 3 members including herself**; every other requirement (advisor, room) is already met. Club name to be decided.
+
+## Families
+
+- **Knox** (Tyler): tech and finance. **Parker** (Ethan): land, agriculture and e-commerce. Layer 1 swapped these by mistake, and the Tyler and Ethan drafts follow the swap; all three need fixing. Parker remains majority stakeholder of P&K.
+- **Sterling** (Madison): media company. Real estate belongs to the Davenports.
+- Home districts for Isabella and Ethan: decided during the per-profile audit.
+
+## Soccer
+
+- The v1 squad stays: **Ryan** captain and centre forward, **Tyler** attacking midfielder, **Marcus** right wing. {{user}}'s possible slot is **left wing**.
+- The left-wing slot is open because a senior left the squad.
+- Qualification match: Charlesworth Kings vs **Ridgeview Technical FC**, a minor Oakmont university (institution and district to be decided). Played at **Kings Ground**.
+- Why it exists: each pre-season the OUL's bottom team from last season plays the best non-league Oakmont side over two legs for the eighth OUL spot. The Kings finished last. The two legs were played **over the summer** and the teams finished level, so Saturday is the decider. If drawn: extra time, then penalties. If Charlesworth loses, Ridgeview takes the OUL spot.
+  - *The two-leg rule and the draw rule were proposed in review and accepted implicitly; confirm when writing the calendar.*
+
+## Clubs and elections
+
+- 3–4 clubs. The freshmen and sophomores have already joined theirs when {{user}} arrives. {{user}} can still join one. Fixes L7.
+- Elections are for **club presidents** and the **Student Council**.
+- Student Council posts: **President** (sophomore) and **Secretary** (freshers only). The whole university votes.
+- Campaigning runs from **Wednesday of week 2 to Tuesday of week 3**.
+  - *Election day assumed to be Wednesday of week 3; confirm. Also confirm club-president elections follow the same schedule.*
+- Cheerleading still exists. The female POV opens with cheerleading and/or the elections.
+
+## Calendar
+
+- The academic year starts in **autumn**. The OUL regular season is in Rain (mid-September to November). Spring term starts in **January**; the year ends in **May**, followed by summer vacation. Fixes L9. Layer 1's "spring term begins" in late March must change.
+- Exact start date: to be decided (PLAN 1.6).
+
+### Opening weeks
+
+| When | Event |
+|---|---|
+| Week 2, Monday | Opening scene. {{user}} arrives. Match is 5 days away. |
+| Week 2, Tuesday | Tryouts (one day). |
+| Week 2, Wednesday | Tryout results. Election campaigning starts. |
+| Week 2, Saturday | Qualification match vs Ridgeview, Kings Ground. |
+| Week 3, Monday–Tuesday | Campaigning continues; ends Tuesday. |
+| Week 3, Wednesday (assumed) | Elections. |
+| Week 3, Saturday | OUL opener (if Charlesworth qualified). |
+
+- Later events (midterms, Festival, finals, Cultural Tour, results, holidays) are placed when the calendar is built.
+- Character events (v1: Victoria's gala, Marcus's house party, Isabella's gallery, Ryan's street racing; new ones for Felix and Quinn): decided during the profile audit.
+
+## POV
+
+- Male and female POV get separate alternate greetings (Phase 2).
+- Female-path shortlist (cheer tryouts, Cotillion, Victoria's Gala committee, Isabella's Exhibition, Kings' Box, B&L pitch competition): decided later.
+
+## World
+
+- Street racing stays **rare and underground**, as in v1. The drafts' "Quarry Runs" network (Ethan as its architect; Marcus, Tyler and Jade as regulars) needs to shrink.
+
+## Still open
+
+1. Start date of the first scene.
+2. Ridgeview Technical: institution type and district (needs a Layer 1 entry as Oakmont's ninth school).
+3. Isabella's and Ethan's home districts.
+4. Character events, including Felix's and Quinn's.
+5. Female-path opening events.
+6. Quinn's club name.
+7. Election day and club-election schedule (see above).
+8. Loss path if Charlesworth loses the qualifier (plot phase, 1.5).
+
+## Pending fixes from the review
+
+To handle during the per-profile audit and the Layer 1/2 revisions.
+
+**All profiles**
+- Ages, enrolment years and "senior year / final year / freshman" lines → sophomores, 20–21, enrolled one year ago. Remove junior-year presidencies, majors-based GPAs from earlier years, and "final season" lines.
+- Make the ten distinct. Current overlaps: Ryan and Marcus share a face, build, voice, club and dislikes; "bad at / incapable of being subtle" appears in 7 profiles; "largely unaware" closes 8 visual impressions; "grateful for the 4:30 PM bell" in 5; signet rings on Felix, Marcus and Jade; restroom-stall calming ritual on Victoria and Ethan; left-eyebrow scar on Marcus and Tyler; swimming on Felix, Jade and Quinn.
+- Nine of ten goal lists end with "form one relationship where I'm valued for myself", and six characters are described as lonely. Together this makes {{user}} the obvious answer for everyone, against the anti-harem principle. Keep it for two or three characters at most.
+- Move secrets into a conditional hidden layer (PLAN principle 6), for example Ethan's racing network (currently in his Occupation and Aliases), Marcus's secrets, Ryan's knee, Madison's archive, Ethan's admin access, Isabella's Foundation deal.
+- Size: the ten drafts are 166k characters (~40k tokens); v1's eight were 36.6k. One full draft is ~4k tokens. The 1.3 split is required before anything loads.
+- Relationships sections are still empty.
+
+**Per profile**
+- **Ryan:** restore captain and centre forward (draft has defensive midfielder). ACL "two years prior" vs "at seventeen". "Starting position after one semester of trial" conflicts with tryouts.
+- **Marcus:** rewrite as the bully (see above). Restore soccer, right wing (draft has lacrosse only). His father is now a congressman, which fixes part of L5 if kept. The two fathers named Richard are still unresolved.
+- **Tyler:** Knox becomes tech and finance (remove Knox Agricultural, grain silo scar, barley scent, Knox Agricultural bracelet, commodities-trader sister, or rework them). Restore soccer, attacking midfielder. "Youngest of the ten" no longer applies. His apartment overlooks the freight spur, which Layer 1 places in Southbrook.
+- **Ethan:** Parker becomes land, agriculture and e-commerce (Palo Alto tech backstory needs rework). Shrink the racing network. Talks mechanics with Felix, who has no mechanical interests.
+- **Isabella:** "rare dual membership no one else has managed" is false (Madison holds the same two clubs). "A year older than her cohort" conflicts with her enrolment. Cheerleading returns.
+- **Madison:** stray characters "纪律" on line 6. "Stone families" undefined. Cheer captaincy returns. Secret recording is a crime in Massachusetts (all-party consent); keep only if meant as a liability.
+- **Jade:** "custodial, not romantic" toward Felix vs weighing a partnership with him; pick one. Her childhood-with-Felix backstory conflicts with Felix growing up in England.
+- **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman.
+- **Quinn:** club becomes sailing-based and is not yet founded; she is a sophomore.
+- **Victoria:** remove the Ryan arrangement and the Ryan–Madison observation.
+
+**Layer 1 (`1stLayer_Theworld.md`)**
+- Knox/Parker swap; "Quin" → "Quinn"; "Northwood Height" → "Northwood Heights".
+- Spring term starts in January, not late March.
+- Add Ridgeview Technical, Oakmont General, Aldridge Preparatory, the quarry and its service roads, Lake Road, Marcus's Southbrook gym.
+- Earlier review points still open: Original/New vs Founding/Emerging framing; district names vs residents; the Fifth Proprietor hook (author-facing wording, needs a conditional entry, needs a proof rule); clubs vs districts (Southbrook Hurricanes vs Blackridge; Westbridge "technical institute" vs "University"); rail service and ground-rent wording; "Rain" must never be a trigger word.
+
+**Layer 2 (`2ndLayer.md`)**
+- Add exact class periods and breaks for the Director; schedule differs from v1.
+- Club Rooms: "assigned by petition" vs "rotated on a booking system"; pick one.
+- Club petitions were in week 2; now clubs are joined in week 1.
+- "Saturday OUL fixtures at Kings Ground" → home fixtures.
+- Hall A and the year split (table above) need adding.
+- State how people treat {{user}}'s unknown Heritage/Merit route.
+- Typos: "Founder's Promise scholar" (undefined), "Mercy-route" → "Merit-route", "do not hiring".
