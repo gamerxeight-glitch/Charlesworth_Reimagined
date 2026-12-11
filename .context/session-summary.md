@@ -68,5 +68,5 @@ Never reference "scripts" or injection mechanics in model-facing text. The LLM h
 
 ### How to continue
 
-Just read `PLAN.md` and `AUDIT.md` in the repo. The author will add files to `Rewrites/` or `content/` as they finish sections. Review each file against the audit findings it addresses and the phase 1 checklist in the plan.
+Just read `PLAN.md`, `AUDIT.md` and `DECISIONS.md` in the repo. `DECISIONS.md` (2026-12-12) supersedes older notes here where they disagree, for example the mains are now sophomores at a three-year university, and the female main is Quinn Hearst. The author will add files to `Rewrites/` or `content/` as they finish sections. Review each file against the audit findings it addresses and the phase 1 checklist in the plan.
 
