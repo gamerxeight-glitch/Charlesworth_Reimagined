@@ -55,7 +55,8 @@ Row 6   {{user}}  | Felix     | NPC
   - Stays in Literature & Arts (v1). Does not run in the elections.
   - Family follows Layer 1 (emerging). Father is a politician, renamed **Graham Conway** (U.S. Representative), ending the two-Richards problem in L5. Mother Laura stays.
   - v1's interest in Madison (not taken seriously) stays.
-  - No Cicero or literary framing. Keeps the eyebrow scar; Tyler loses his. Knuckle-cracking and shoulder-slapping belong to Marcus; Ryan loses them.
+  - No Cicero or literary framing. No scars. Nothing invented about his Aldridge years (no fights or suspensions). Knuckle-cracking and shoulder-slapping belong to Marcus; Ryan loses them.
+  - "Gym freak" is a trait only. When and how he trains is left open.
   - Aliases and some Notable Features will be cut by the author at the final stage.
   - Revised draft written 2026-12-12.
 - **Felix:** "outlaw" means he is the odd one out among the ten, not a criminal. Keep the word "outlaw" out of model-facing text. Dark hair, ear length. He smiles when there's a reason to. Butler: Arthur. Does not play soccer. Seat: Row 6, middle, next to {{user}}.
