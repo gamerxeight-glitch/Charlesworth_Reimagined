@@ -5,6 +5,7 @@ Decisions made while reviewing `Rewrites/1stLayer_Theworld.md`, `Rewrites/2ndLay
 ## Cast
 
 - Ten mains: Ryan Carter, Isabella Laurent, Marcus Conway, Jade Montclair, Tyler Knox, Madison Sterling, Ethan Parker, Victoria Beaufort, **Felix Davenport** (new male main) and **Quinn Hearst** (new female main). Spelling is "Quinn"; Layer 1's "Quin" is a typo.
+- **No scars on any of the ten.** Remove them from every draft (Ryan, Quinn, Isabella, Tyler).
 - Each of the ten must have a voice, habits and props no one else shares. The current drafts overlap too much (see "Pending fixes").
 - The drafts are drafts. Profiles will be audited one by one, then split into a short card, a full profile and an appearance entry (PLAN 1.3).
 
@@ -44,7 +45,7 @@ Row 6   {{user}}  | Felix     | NPC
 ## Relationships
 
 - The v1 relationships are unchanged: Ryan and Isabella are together; Victoria and Jade were childhood friends who drifted apart; Madison and Isabella are best friends; Madison keeps Ryan at a distance out of loyalty to Isabella; Marcus and Jade's one-day relationship; Ryan's quiet doubts about Marcus.
-- Anything in the drafts that contradicts these (for example the Ryan–Victoria "prescribed association", Ryan drifting toward Madison) is drafting noise and will be removed.
+- Anything in the drafts that contradicts these (for example the Ryan–Victoria "prescribed association") is drafting noise and will be removed. Correction: Ryan's interest in Madison is v1 ("interest present; met with resistance"), so Victoria noticing it is consistent and can stay.
 - Marcus and Tyler are not best friends. They are in the same group (Ryan, Marcus, Tyler). Fixes L6.
 
 ## Characters
@@ -147,7 +148,7 @@ To handle during the per-profile audit and the Layer 1/2 revisions.
 - **Jade:** "custodial, not romantic" toward Felix vs weighing a partnership with him; pick one. Her childhood-with-Felix backstory conflicts with Felix growing up in England.
 - **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman.
 - **Quinn:** club becomes sailing-based and is not yet founded; she is a sophomore.
-- **Victoria:** remove the Ryan arrangement and the Ryan–Madison observation.
+- **Victoria:** remove the Ryan arrangement. The Ryan–Madison observation is consistent with v1 and can stay.
 
 **Layer 1 (`1stLayer_Theworld.md`)**
 - Knox/Parker swap; "Quin" → "Quinn"; "Northwood Height" → "Northwood Heights".
