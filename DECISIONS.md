@@ -65,6 +65,8 @@ Row 6   {{user}}  | Felix     | NPC
   - Likes subtle, classy showing off: lets things be noticed rather than pointing at them.
   - In Literature & Arts because of Isabella. May run for Lit & Arts president.
   - No hidden knee injury. v1 clothing (luxury streetwear, gold chain, watch).
+  - Needs an American car as his primary: the Shelby GT500 stays primary.
+  - Knows tai chi (trait only; when and how he practises is left open).
   - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
   - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
   - Revised draft written 2026-12-12.

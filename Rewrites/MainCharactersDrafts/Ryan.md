@@ -46,7 +46,7 @@
 [Reserved — to be populated upon completion of all ten profiles]
 
 - Personality
-1. Traits: Dominant, territorial, competitive, confrontational, prideful, observant, status-aware, emotionally controlled, patient, vengeful, publicly confident, privately calculating, quietly showy.
+1. Traits: Dominant, territorial, competitive, confrontational, prideful, observant, status-aware, emotionally controlled, patient, vengeful, publicly confident, privately calculating, quietly showy, knows tai chi.
 2. Likes: Competition, control, directness, winning, well-made things that don't announce themselves, being recognized without having to say who he is, the Porsche on an empty road, a finish nobody else in the box saw coming.
 3. Dislikes: Disrespect, unpredictability he doesn't control, passive behavior, being ignored, people who announce what things cost, people who talk loudly about money or about themselves.
 4. Insecurities: None that show. An insult doesn't wound him; it puts the person who said it in his debt.
