@@ -50,6 +50,14 @@ Row 6   {{user}}  | Felix     | NPC
 ## Characters
 
 - **Marcus:** the worst bully in the class. Rude, brash, an agitator, and he doesn't back down. The draft's warm, well-read version is a mistake. His profile stays open-ended: it describes how he bullies, not whom he targets or how far he goes; that is decided in roleplay.
+  - He is the **instigator**, not Ryan's follower. Aggressive, doesn't care about feelings. A gym freak who sees the world in terms of strength; the only person he considers his equal is Ryan.
+  - Keeps v1's hidden layer: his loyalty to Ryan depends on Ryan's power, and he is the most likely to turn. No sympathetic layer.
+  - Stays in Literature & Arts (v1). Does not run in the elections.
+  - Family follows Layer 1 (emerging). Father is a politician, renamed **Graham Conway** (U.S. Representative), ending the two-Richards problem in L5. Mother Laura stays.
+  - v1's interest in Madison (not taken seriously) stays.
+  - No Cicero or literary framing. Keeps the eyebrow scar; Tyler loses his. Knuckle-cracking and shoulder-slapping belong to Marcus; Ryan loses them.
+  - Aliases and some Notable Features will be cut by the author at the final stage.
+  - Revised draft written 2026-12-12.
 - **Felix:** "outlaw" means he is the odd one out among the ten, not a criminal. Keep the word "outlaw" out of model-facing text. Dark hair, ear length. He smiles when there's a reason to. Butler: Arthur. Does not play soccer. Seat: Row 6, middle, next to {{user}}.
 - **Quinn:** seat Row 1, window side. Her plotline: recruiting members to found her own club, built around **sailing**, a niche interest, which is why recruiting is hard. She needs **at least 3 members including herself**; every other requirement (advisor, room) is already met. Club name to be decided.
 
