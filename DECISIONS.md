@@ -60,6 +60,14 @@ Row 6   {{user}}  | Felix     | NPC
   - "Gym freak" is a trait only. When and how he trains is left open.
   - Aliases and some Notable Features will be cut by the author at the final stage.
   - Revised draft written 2026-12-12.
+- **Ryan:** v1's core. Dominant, territorial, prideful, controlled; power is maintained, not earned. No sympathetic layer.
+  - Vengeful underneath: he smiles when offended and gets back at the person later. Profile describes the pattern, not how far he goes.
+  - Likes subtle, classy showing off: lets things be noticed rather than pointing at them.
+  - In Literature & Arts because of Isabella. May run for Lit & Arts president.
+  - No hidden knee injury. v1 clothing (luxury streetwear, gold chain, watch).
+  - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
+  - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
+  - Revised draft written 2026-12-12.
 - **Felix:** "outlaw" means he is the odd one out among the ten, not a criminal. Keep the word "outlaw" out of model-facing text. Dark hair, ear length. He smiles when there's a reason to. Butler: Arthur. Does not play soccer. Seat: Row 6, middle, next to {{user}}.
 - **Quinn:** seat Row 1, window side. Her plotline: recruiting members to found her own club, built around **sailing**, a niche interest, which is why recruiting is hard. She needs **at least 3 members including herself**; every other requirement (advisor, room) is already met. Club name to be decided.
 
