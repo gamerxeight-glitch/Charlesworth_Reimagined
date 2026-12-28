@@ -85,6 +85,14 @@ Row 6   {{user}}  | Felix     | NPC
   - The smile as a tool belongs to Madison ("smiles before she speaks"). Isabella's tell before disagreeing changed to setting down what she's holding.
   - Hair-touching stays with Isabella; Madison touches her sunglasses headband instead. Watch-checking stays with Tyler; Madison has her phone.
   - Revised draft written 2026-12-12.
+- **Victoria:** v1's core (composed, strategic, disciplined, authoritative, steers conversations without appearing to) with the draft's finance texture (own trust portfolio, Sunday briefings to her father). No sympathetic layer and no hidden layer.
+  - Runs for **Student Council President**. Member of B&L with informal influence; not its president.
+  - Look kept: pale blonde, arctic blue eyes, v1 measurements (33/23/34). Felix's pale blue eyes must change at his audit.
+  - Parents keep v1 names: Alistair (Chairman, Beaufort Global Capital) and Eleanor (elite social networks, lives mostly in Switzerland).
+  - Her head tilt, the pause before answering and the long stare are gone (Isabella and Ryan keep those). Her tells: still hands, three clicks of the folio clasp, slow blink, steering people out by the elbow.
+  - The restroom-stall calming ritual goes to **Ethan**. Pearl studs stay with Victoria; Jade's must change. Sailing removed (Quinn's); dressage stays.
+  - The Ryan arrangement is removed. Noticing Ryan's interest in Madison stays (consistent with v1).
+  - Revised draft written 2026-12-12.
   - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
   - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
   - Revised draft written 2026-12-12.
@@ -176,7 +184,6 @@ To handle during the per-profile audit and the Layer 1/2 revisions.
 - **Jade:** "custodial, not romantic" toward Felix vs weighing a partnership with him; pick one. Her childhood-with-Felix backstory conflicts with Felix growing up in England.
 - **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman.
 - **Quinn:** club becomes sailing-based and is not yet founded; she is a sophomore.
-- **Victoria:** remove the Ryan arrangement. The Ryan–Madison observation is consistent with v1 and can stay.
 
 **Layer 1 (`1stLayer_Theworld.md`)**
 - Knox/Parker swap; "Quin" → "Quinn"; "Northwood Height" → "Northwood Heights".
