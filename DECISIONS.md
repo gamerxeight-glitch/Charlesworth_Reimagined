@@ -93,6 +93,15 @@ Row 6   {{user}}  | Felix     | NPC
   - The restroom-stall calming ritual goes to **Ethan**. Pearl studs stay with Victoria; Jade's must change. Sailing removed (Quinn's); dressage stays.
   - The Ryan arrangement is removed. Noticing Ryan's interest in Madison stays (consistent with v1).
   - Revised draft written 2026-12-12.
+- **Jade:** v1's core (detached, guarded, minimal speech, walks away, principled) with the draft's film photography, industrial-decay archive and robotics texture. No sympathetic layer and no hidden layer.
+  - v1 style: leather jackets, structured skirts, boots, minimal accessories.
+  - **Felix, Jade and Victoria were childhood friends who have since grown apart.** No pairing expectation between Jade and Felix. Felix's draft (raised in England, no peer group) must change to fit; Victoria's Relationships section must reflect it.
+  - Victoria relationship is v1's quiet drift; the draft's private competitiveness is removed.
+  - Keeps the signet ring (Felix loses his). Pearls removed (Victoria's); no earrings. Open-water swimming removed (Quinn's). Garage work and steel-toe boots removed (Quinn has engines); her hands-on work is cameras and robotics. Exhibition goal removed (Isabella's).
+  - Measurements shifted to 32/23/34 so they differ from Victoria's.
+  - Parents keep v1 names: Victor (head of Montclair Asset Group) and Celeste (keeper of the family legacy).
+  - Not running in the elections.
+  - Revised draft written 2026-12-12.
   - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
   - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
   - Revised draft written 2026-12-12.
@@ -181,8 +190,7 @@ To handle during the per-profile audit and the Layer 1/2 revisions.
 - **Ethan:** Parker becomes land, agriculture and e-commerce (Palo Alto tech backstory needs rework). Shrink the racing network. Talks mechanics with Felix, who has no mechanical interests.
 - **Isabella:** "rare dual membership no one else has managed" is false (Madison holds the same two clubs). "A year older than her cohort" conflicts with her enrolment. Cheerleading returns.
 - **Madison:** stray characters "纪律" on line 6. "Stone families" undefined. Cheer captaincy returns. Secret recording is a crime in Massachusetts (all-party consent); keep only if meant as a liability.
-- **Jade:** "custodial, not romantic" toward Felix vs weighing a partnership with him; pick one. Her childhood-with-Felix backstory conflicts with Felix growing up in England.
-- **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman.
+- **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman. Eyes change from pale blue (Victoria's). Loses the signet ring (Jade's). Childhood must include Oakmont and his friendship with Jade and Victoria.
 - **Quinn:** club becomes sailing-based and is not yet founded; she is a sophomore.
 
 **Layer 1 (`1stLayer_Theworld.md`)**
