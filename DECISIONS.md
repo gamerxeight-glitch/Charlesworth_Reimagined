@@ -67,6 +67,15 @@ Row 6   {{user}}  | Felix     | NPC
   - No hidden knee injury. v1 clothing (luxury streetwear, gold chain, watch).
   - Needs an American car as his primary: the Shelby GT500 stays primary.
   - Knows tai chi (trait only; when and how he practises is left open).
+  - Porsche 911 Turbo S and Range Rover SV Autobiography stay as his other two cars.
+- **Isabella:** v1's core (soft, composed, quietly strategic, avoids conflict) with the draft's art, fashion and French texture. No sympathetic layer and no hidden layer (v1's "warmth is intentional" is dropped).
+  - Lives in **New Eastwood** (Layer 1), in the draft's 2011 villa.
+  - Cheerleader on Madison's squad. Members of Lit & Arts and B&L.
+  - Doesn't run in the elections; supports Ryan if he runs.
+  - Look kept as drafted (heart-shaped face, brown eyes, chestnut waves), minus the scar. Measurements kept.
+  - Family uses v1 names: father Lucien (Laurent Holdings), mother Amélie (cultural and art institutions, Laurent Foundation).
+  - Head tilt stays with Isabella (v1), so Victoria's "five-degree" tilt must change. "Aesthetically ruthless" and "secretly competitive with Victoria" removed from Isabella; Jade's draft can keep them.
+  - Revised draft written 2026-12-12.
   - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
   - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
   - Revised draft written 2026-12-12.
@@ -77,7 +86,7 @@ Row 6   {{user}}  | Felix     | NPC
 
 - **Knox** (Tyler): tech and finance. **Parker** (Ethan): land, agriculture and e-commerce. Layer 1 swapped these by mistake, and the Tyler and Ethan drafts follow the swap; all three need fixing. Parker remains majority stakeholder of P&K.
 - **Sterling** (Madison): media company. Real estate belongs to the Davenports.
-- Home districts for Isabella and Ethan: decided during the per-profile audit.
+- Isabella lives in New Eastwood. Ethan's home district: decided during his audit.
 
 ## Soccer
 
@@ -129,7 +138,7 @@ Row 6   {{user}}  | Felix     | NPC
 
 1. Start date of the first scene.
 2. Ridgeview Technical: institution type and district (needs a Layer 1 entry as Oakmont's ninth school).
-3. Isabella's and Ethan's home districts.
+3. Ethan's home district.
 4. Character events, including Felix's and Quinn's.
 5. Female-path opening events.
 6. Quinn's club name.
