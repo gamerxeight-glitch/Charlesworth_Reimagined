@@ -76,6 +76,15 @@ Row 6   {{user}}  | Felix     | NPC
   - Family uses v1 names: father Lucien (Laurent Holdings), mother Amélie (cultural and art institutions, Laurent Foundation).
   - Head tilt stays with Isabella (v1), so Victoria's "five-degree" tilt must change. "Aesthetically ruthless" and "secretly competitive with Victoria" removed from Isabella; Jade's draft can keep them.
   - Revised draft written 2026-12-12.
+- **Madison:** v1's core (charismatic, manipulative, socially dominant, warm-to-cutting, indirect control) with the draft's media-heir texture. No sympathetic layer and no hidden layer.
+  - Information control goes back to v1: word-of-mouth gossip. No secret recording, no archive, no exposé goal.
+  - Cheer captain (named this year after the seniors left). Member of Lit & Arts and B&L. Not running in the elections.
+  - Parents keep v1 names, recast for media: Andrew Sterling runs Sterling Media; Vanessa Sterling, former TV presenter, handles media and public image strategy.
+  - v1's controlling, possessive ex stays as background (placed at Aldridge).
+  - Look kept: blonde, brown eyes, measurements. Victoria also stays blonde.
+  - The smile as a tool belongs to Madison ("smiles before she speaks"). Isabella's tell before disagreeing changed to setting down what she's holding.
+  - Hair-touching stays with Isabella; Madison touches her sunglasses headband instead. Watch-checking stays with Tyler; Madison has her phone.
+  - Revised draft written 2026-12-12.
   - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
   - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
   - Revised draft written 2026-12-12.
