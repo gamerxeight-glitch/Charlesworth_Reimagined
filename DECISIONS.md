@@ -102,6 +102,19 @@ Row 6   {{user}}  | Felix     | NPC
   - Parents keep v1 names: Victor (head of Montclair Asset Group) and Celeste (keeper of the family legacy).
   - Not running in the elections.
   - Revised draft written 2026-12-12.
+- **Tyler:** v1's core (analytical, detached, blunt, low engagement with what he finds irrelevant), but he keeps the draft's **fast-talking**, logistics-heavy speech when something matters. No sympathetic layer, no hidden layer.
+  - v1 look: hair dyed deep red; amber eyes kept from the draft. Keeps the **slouch** (Felix loses his). Keeps the smartwatch and watch-checking.
+  - Attacking midfielder restored. Knox is tech and finance (agricultural details removed). Age anxiety and "youngest" angle removed. No scar.
+  - Parents keep v1 names: Gregory (co-founder, P&K) and Helen (systems and infrastructure). Lives in Riverside.
+  - Third car changed from Porsche Taycan (Ethan's) to Lucid Air Sapphire.
+  - Not running in the elections.
+  - Revised draft written 2026-12-12.
+- **Ethan:** v1's core (composed, disciplined, clear and direct, underestimated). Plain speech, no tech jargon (that's Tyler's). No sympathetic layer, no hidden layer.
+  - v1 look and style (glasses, button-ups, tailored trousers, clean shoes, simple watch). Lives in **Riverside** (v1).
+  - Parker is land, agriculture and e-commerce; Palo Alto startup backstory removed. Parents keep v1 names: Jonathan (majority owner, P&K) and Catherine (operations and global logistics).
+  - **Racing network cut entirely.** Keeps the course-registration and Club Room booking system and his admin access to it, in the open profile.
+  - Keeps the restroom-stall ritual. Not running in the elections.
+  - Revised draft written 2026-12-12.
   - Face, build, eyes and hair redone to be distinct from everyone: ash-brown hair, grey eyes, lean striker's build (~78 kg, 185 cm).
   - Keeps v1's hidden layer: trusts Marcus but not blindly; possessive of Isabella even if she ends it.
   - Revised draft written 2026-12-12.
@@ -112,7 +125,7 @@ Row 6   {{user}}  | Felix     | NPC
 
 - **Knox** (Tyler): tech and finance. **Parker** (Ethan): land, agriculture and e-commerce. Layer 1 swapped these by mistake, and the Tyler and Ethan drafts follow the swap; all three need fixing. Parker remains majority stakeholder of P&K.
 - **Sterling** (Madison): media company. Real estate belongs to the Davenports.
-- Isabella lives in New Eastwood. Ethan's home district: decided during his audit.
+- Isabella lives in New Eastwood. Ethan and Tyler live in Riverside. Layer 1 updated (2026-12-12).
 
 ## Soccer
 
@@ -158,13 +171,12 @@ Row 6   {{user}}  | Felix     | NPC
 
 ## World
 
-- Street racing stays **rare and underground**, as in v1. The drafts' "Quarry Runs" network (Ethan as its architect; Marcus, Tyler and Jade as regulars) needs to shrink.
+- Street racing stays **rare and underground**, as in v1. Ethan's "Quarry Runs" network is cut. Ryan and Marcus have raced at a few of Vitale's invitation-only nights.
 
 ## Still open
 
 1. Start date of the first scene.
 2. Ridgeview Technical: institution type and district (needs a Layer 1 entry as Oakmont's ninth school).
-3. Ethan's home district.
 4. Character events, including Felix's and Quinn's.
 5. Female-path opening events.
 6. Quinn's club name.
@@ -186,15 +198,12 @@ To handle during the per-profile audit and the Layer 1/2 revisions.
 **Per profile**
 - **Ryan:** restore captain and centre forward (draft has defensive midfielder). ACL "two years prior" vs "at seventeen". "Starting position after one semester of trial" conflicts with tryouts.
 - **Marcus:** rewrite as the bully (see above). Restore soccer, right wing (draft has lacrosse only). His father is now a congressman, which fixes part of L5 if kept. The two fathers named Richard are still unresolved.
-- **Tyler:** Knox becomes tech and finance (remove Knox Agricultural, grain silo scar, barley scent, Knox Agricultural bracelet, commodities-trader sister, or rework them). Restore soccer, attacking midfielder. "Youngest of the ten" no longer applies. His apartment overlooks the freight spur, which Layer 1 places in Southbrook.
-- **Ethan:** Parker becomes land, agriculture and e-commerce (Palo Alto tech backstory needs rework). Shrink the racing network. Talks mechanics with Felix, who has no mechanical interests.
 - **Isabella:** "rare dual membership no one else has managed" is false (Madison holds the same two clubs). "A year older than her cohort" conflicts with her enrolment. Cheerleading returns.
 - **Madison:** stray characters "纪律" on line 6. "Stone families" undefined. Cheer captaincy returns. Secret recording is a crime in Massachusetts (all-party consent); keep only if meant as a liability.
-- **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman. Eyes change from pale blue (Victoria's). Loses the signet ring (Jade's). Childhood must include Oakmont and his friendship with Jade and Victoria.
+- **Felix:** hair dark, not dark blond; smiles when there's a reason; he is a sophomore, not a freshman. Eyes change from pale blue (Victoria's). Loses the signet ring (Jade's) and the slouch (Tyler's). Childhood must include Oakmont and his friendship with Jade and Victoria.
 - **Quinn:** club becomes sailing-based and is not yet founded; she is a sophomore.
 
 **Layer 1 (`1stLayer_Theworld.md`)**
-- Knox/Parker swap; "Quin" → "Quinn"; "Northwood Height" → "Northwood Heights".
 - Spring term starts in January, not late March.
 - Add Ridgeview Technical, Oakmont General, Aldridge Preparatory, the quarry and its service roads, Lake Road, Marcus's Southbrook gym.
 - Earlier review points still open: Original/New vs Founding/Emerging framing; district names vs residents; the Fifth Proprietor hook (author-facing wording, needs a conditional entry, needs a proof rule); clubs vs districts (Southbrook Hurricanes vs Blackridge; Westbridge "technical institute" vs "University"); rail service and ground-rent wording; "Rain" must never be a trigger word.

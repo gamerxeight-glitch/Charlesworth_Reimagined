@@ -26,13 +26,13 @@ They arrived between the 1980s and the 2010s. They do not hold founding mythos, 
 - **Laurent**: French-rooted luxury and cultural empire. Fashion houses, art acquisitions, museum boards, and taste-making influence. They entered Oakmont society by underwriting the right galas.
 - **Conway**: Political dynasty. Senators, governors, and federal representatives across multiple generations. The only family among the elite that still needs voters, polling data, and precinct captains.
 - **Sterling**: Global media, news syndicates, press, and broadcasting networks. They shape what the country knows about Oakmont before the town knows it itself.
-- **Knox**: Agricultural and food commodity giant. Co-founders (with the Parkers) of Parker & Knox Global Holdings (P&K), a digital commerce and infrastructure system rivaling Amazon in regional scope.
-- **Parker**: Majority stakeholders of P&K. Expertise in emerging technologies and engineering. They built the logistics spine that delivers goods to Oakmont doorsteps and designed the smart-grid pilots in New Eastwood.
+- **Knox**: Technology and finance. Co-founders (with the Parkers) of Parker & Knox Global Holdings (P&K), a digital commerce and infrastructure system rivaling Amazon in regional scope. They built P&K's digital infrastructure and designed the smart-grid pilots in New Eastwood.
+- **Parker**: Land, agriculture and e-commerce. Majority stakeholders of P&K. Their farmland and food production sit behind the logistics spine that delivers goods to Oakmont doorsteps.
 - **Hearst**: Global shipping, mining, and natural resources. A private oil company behind a wall of philanthropic foundations. Extractive wealth dressed in conservation grants.
 
 **The Current Generation**
 
-In 2026, the undergraduate cohort at Charlesworth University includes the designated heirs and representatives of these houses: Victoria Beaufort, Jade Montclair, Felix Davenport, Ryan Carter, Isabella Laurent, Marcus Conway, Madison Sterling, Quin Hearst, Ethan Parker, and Tyler Knox.
+In 2026, the undergraduate cohort at Charlesworth University includes the designated heirs and representatives of these houses: Victoria Beaufort, Jade Montclair, Felix Davenport, Ryan Carter, Isabella Laurent, Marcus Conway, Madison Sterling, Quinn Hearst, Ethan Parker, and Tyler Knox.
 
 ### 2. The Nine Districts
 
@@ -41,14 +41,14 @@ Oakmont is segmented by topography, vintage, and invisible property lines. There
 | District | Character | Anchor Residents / Landmarks |
 |----------|-----------|------------------------------|
 | **Grand Lakes District** | Recreational zone. Public beaches, private boathouses, summer marinas, resort cottages, and the municipal sailing club. In July, the population doubles with seasonal residents. The smell of lake weed, diesel, and charcoal grills hangs over the docks. | The "Lost Quarter" public trust land. The OUL summer showcase pitch. |
-| **New Eastwood** | Modern luxury residential. Heated driveways, glass curtain walls, smart-home architecture, and underground parking. The streets are wider; the trees are younger. | Parkers and Laurents. |
+| **New Eastwood** | Modern luxury residential. Heated driveways, glass curtain walls, smart-home architecture, and underground parking. The streets are wider; the trees are younger. | Laurents. |
 | **Greater Eastwood** | Traditional elite estates. Wrought iron, gravel drives, brick and limestone facades set back behind hedgerows. The silence is older here. | Carters, Conways, and Hearsts. |
-| **Riverside** | Affluent residential. Renovated Victorians, riverside condos, and the last of the old boatyard families who sold out at the right time. The commuter rail station sits here. | Sterlings and Knoxs. |
+| **Riverside** | Affluent residential. Renovated Victorians, riverside condos, and the last of the old boatyard families who sold out at the right time. The commuter rail station sits here. | Sterlings, Knoxes and Parkers. |
 | **Kingsridge** | High-value academic and commercial heart. Charlesworth University’s main campus, the downtown hotel strip, the enclosed shopping arcade, and the municipal parking structures that fund the town budget. On match Saturdays, traffic is rerouted entirely. | Charlesworth University; downtown core. |
 | **Southbrook** | Industrial and service sector. Brick warehouses converted to last-mile logistics hubs, a working freight spur, and the blue-collar backbone of the town. | Vitale Auto Garage; Blackridge College; Iron Lantern Pub. |
 | **Education District** | A dense cluster of universities, preparatory schools, the Research Park, and shared athletic facilities. Brutalist concrete beside donor-funded glass. The intellectual muscle of Oakmont. | Hosts Eastwood College, Harrisfield Conservatory, Northington Institute, Redford University, and Oakmont Community College. |
 | **Old Oakmont** | Administrative and historic core. Granite municipal buildings, the courthouse, the post office, and the oak-lined square where protest permits are filed and ignored. | Government offices; Westbridge University; Rossi’s Italian Kitchen; Maple & Bean Café. |
-| **Northwood Height** | High-end residential on the northeastern cliffs. Views of Lake Ashford, architect-designed homes, and a newer tax base that funds the school district’s AP programs. | Beauforts, Montclairs, and Davenports. |
+| **Northwood Heights** | High-end residential on the northeastern cliffs. Views of Lake Ashford, architect-designed homes, and a newer tax base that funds the school district’s AP programs. | Beauforts, Montclairs, and Davenports. |
 
 ### 3. The Fourth Season
 
@@ -86,7 +86,7 @@ Oakmont operates like a standard Massachusetts municipality with extremely wealt
 
 - **Governance:** An elected mayor and seven-person town council. Zoning meetings are standing-room-only because multi-million dollar views depend on them. The police department is a standard municipal force; the chief is appointed by the council.
 - **Transit:** Interstate access is via a single state highway that floods during heavy Rain and ices over in Winter. The commuter rail to Boston runs on a reduced Sunday schedule on major OUL match days to manage platform crowding.
-- **Property:** Davenport ground trusts still appear in title searches. New Eastwood and Northwood Height have active homeowners’ associations with legitimate legal authority. Fines for unapproved paint colors are real and enforceable.
+- **Property:** Davenport ground trusts still appear in title searches. New Eastwood and Northwood Heights have active homeowners’ associations with legitimate legal authority. Fines for unapproved paint colors are real and enforceable.
 - **Commerce:** The Oakmont Public Market in Greater Eastwood operates under 1923 charter rules: individual butchers, fishmongers, florists. Chain retail is concentrated in Kingsridge. Delivery culture is stratified by district; same-day P&K delivery is universal, but leaving cardboard boxes on a Greater Eastwood porch is considered a neighborly offense.
 - **Alcohol:** Last call is 1:00 AM by town ordinance. The real drinking happens in private residences, Grand Lakes boathouses, and the Iron Lantern Pub in Southbrook, where the owner does not check IDs if you can name the starting eleven of any OUL side.
-- **Technology:** Municipal fiber was installed via a Parker infrastructure grant. Usage is standard. The Founding Families still maintain unlisted landlines and paper filing systems out of habit, not paranoia.
+- **Technology:** Municipal fiber was installed via a Knox infrastructure grant. Usage is standard. The Founding Families still maintain unlisted landlines and paper filing systems out of habit, not paranoia.
